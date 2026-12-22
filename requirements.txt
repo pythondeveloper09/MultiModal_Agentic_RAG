@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+langchain-google-genai
+langchain-openai
+chromadb
+pymupdf
+pypdf
+pillow
